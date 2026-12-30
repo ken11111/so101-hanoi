@@ -1,0 +1,2 @@
+start_unix,end_unix,model,mode,k,piece,src,dst,src_level,dst_level,end_reason,result,note
+1796938268.549,1796938273.549,g3g,seven,1,ring_s,-60,60,2,0,画面の応答がない,ng,test

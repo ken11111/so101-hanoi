@@ -1,0 +1,41 @@
+{
+"start": 1796938244.9447808,
+"backend": "mock",
+"joints": [
+"shoulder_pan",
+"shoulder_lift",
+"elbow_flex",
+"wrist_flex",
+"wrist_roll",
+"gripper"
+],
+"unit": "deg",
+"hz": 50,
+"config": {
+"safety": {
+"rate": [
+90.0,
+90.0,
+90.0,
+90.0,
+90.0,
+200.0
+],
+"slow_rate": 20.0,
+"watchdog": 0.3,
+"follow_err": 20.0,
+"follow_sec": 0.5
+},
+"start_pose": {
+"deg": [
+0.0,
+-98.5,
+94.5,
+34.4,
+0.0,
+95.0
+],
+"tol": 3.0
+}
+}
+}

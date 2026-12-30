@@ -1,0 +1,7 @@
+start_unix,end_unix,model,mode,k,piece,src,dst,src_level,dst_level,end_reason,result,note
+1797536911.669,1797536931.969,g3g,seven_auto,1,ring_s,-60,60,2,0,止まった(置く間の当たり(肩の負荷 -27 %)),ng,
+1797536982.155,1797537002.355,g3g,seven_auto,1,ring_s,-60,60,2,0,止まった(置く間の当たり(肩の負荷 -28 %)),ng,
+1797537071.687,1797537103.587,g3g,seven_auto,1,ring_s,-60,60,2,0,end,auto,
+1797537108.092,1797537142.042,g3g,seven_auto,2,ring_m,-60,0,1,0,end,auto,
+1797537146.757,1797537179.807,g3g,seven_auto,3,ring_s,60,0,0,1,end,auto,
+1797537184.074,1797537209.574,g3g,seven_auto,4,ring_l,-60,60,0,0,止まった(置く間の当たり(肩の負荷 -28 %)),ng,

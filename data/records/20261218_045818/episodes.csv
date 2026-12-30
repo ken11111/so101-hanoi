@@ -1,0 +1,3 @@
+start_unix,end_unix,model,mode,k,piece,src,dst,src_level,dst_level,end_reason,result,note
+1797537524.425,1797537556.575,g3g,seven_auto,1,ring_s,-60,60,2,0,end,auto,
+1797537561.045,1797537568.195,g3g,seven_auto,2,ring_m,-60,0,1,0,止まった(2 手目: つかみ直しても握りが大きい(握り 11.2° > 9°、つかみ直し 3 回)),ng,

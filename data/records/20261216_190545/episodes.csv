@@ -1,0 +1,9 @@
+start_unix,end_unix,model,mode,k,piece,src,dst,src_level,dst_level,end_reason,result,note
+1797415554.676,1797415586.826,g3g,seven_auto,1,ring_s,-60,60,2,0,end,auto,
+1797415591.296,1797415625.296,g3g,seven_auto,2,ring_m,-60,0,1,0,end,auto,
+1797415629.948,1797415653.848,g3g,seven_auto,3,ring_s,60,0,0,1,止まった(置く間の当たり(肩の負荷 -22 %)),ng,
+1797415722.640,1797415754.690,g3g,seven_auto,1,ring_s,-60,60,2,0,end,auto,
+1797415759.158,1797415781.708,g3g,seven_auto,2,ring_m,-60,0,1,0,STOPPED では動かせない(置く間の当たり(肩の負荷 -21 %)),ng,
+1797415841.909,1797415874.359,g3g,seven_auto,1,ring_s,-60,60,2,0,end,auto,
+1797415878.982,1797415912.932,g3g,seven_auto,2,ring_m,-60,0,1,0,end,auto,
+1797415917.599,1797415941.299,g3g,seven_auto,3,ring_s,60,0,0,1,止まった(置く間の当たり(肩の負荷 -21 %)),ng,

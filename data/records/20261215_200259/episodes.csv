@@ -1,0 +1,13 @@
+start_unix,end_unix,model,mode,k,piece,src,dst,src_level,dst_level,end_reason,result,note
+1797332588.398,1797332620.098,g3g,seven_auto,1,ring_s,-60,60,2,0,end,auto,
+1797332622.058,1797332656.058,g3g,seven_auto,2,ring_m,-60,0,1,0,end,auto,
+1797332658.060,1797332690.860,g3g,seven_auto,3,ring_s,60,0,0,1,end,auto,
+1797332692.413,1797332729.413,g3g,seven_auto,4,ring_l,-60,60,0,0,end,auto,
+1797332731.915,1797332742.215,g3g,seven_auto,5,ring_s,0,-60,1,0,止まった(つかめていない(握り -8.5°、範囲 0.5〜6.5°)),ng,
+1797332790.732,1797332822.832,g3g,seven_auto,1,ring_s,-60,60,2,0,end,auto,
+1797332824.739,1797332858.689,g3g,seven_auto,2,ring_m,-60,0,1,0,end,auto,
+1797332860.707,1797332892.757,g3g,seven_auto,3,ring_s,60,0,0,1,end,auto,
+1797332894.323,1797332930.973,g3g,seven_auto,4,ring_l,-60,60,0,0,end,auto,
+1797332933.396,1797332965.546,g3g,seven_auto,5,ring_s,0,-60,1,0,end,auto,
+1797332967.466,1797332999.716,g3g,seven_auto,6,ring_m,0,60,0,1,end,auto,
+1797333001.393,1797333034.043,g3g,seven_auto,7,ring_s,-60,60,0,2,end,ng,

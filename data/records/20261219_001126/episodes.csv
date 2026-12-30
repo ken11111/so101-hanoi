@@ -1,0 +1,13 @@
+start_unix,end_unix,model,mode,k,piece,src,dst,src_level,dst_level,end_reason,result,note
+1797606708.783,1797606740.983,g3g,seven_auto,1,ring_s,-60,60,2,0,end,auto,
+1797606745.490,1797606779.640,g3g,seven_auto,2,ring_m,-60,0,1,0,end,auto,
+1797606784.059,1797606817.209,g3g,seven_auto,3,ring_s,60,0,0,1,end,auto,
+1797606821.386,1797606857.536,g3g,seven_auto,4,ring_l,-60,60,0,0,end,auto,
+1797606863.052,1797606894.752,g3g,seven_auto,5,ring_s,0,-60,1,0,end,auto,
+1797606899.354,1797606931.604,g3g,seven_auto,6,ring_m,0,60,0,1,end,auto,
+1797606935.872,1797606966.422,g3g,seven_auto,7,ring_s,-60,60,0,2,end,ng,
+1797607049.664,1797607081.564,g3g,seven_auto,1,ring_s,-60,60,2,0,end,auto,
+1797607086.071,1797607120.121,g3g,seven_auto,2,ring_m,-60,0,1,0,end,auto,
+1797607124.888,1797607157.338,g3g,seven_auto,3,ring_s,60,0,0,1,end,auto,
+1797607161.554,1797607197.904,g3g,seven_auto,4,ring_l,-60,60,0,0,end,auto,
+1797607203.319,1797607223.869,g3g,seven_auto,5,ring_s,0,-60,1,0,止まった(置く間の当たり(肩の指令 − 実際 -1.6°)),ng,

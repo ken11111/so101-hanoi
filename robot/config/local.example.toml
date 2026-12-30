@@ -1,0 +1,77 @@
+# 7 手を 4 回続けて成功した回(2026-12-20 19:41〜、記録 20261220_194133)に使っていた値。
+# config/local.toml という名前で写して使う。意味は common.toml の説明を見る。
+# 台座の置き方・腕の個体・カメラの位置に合わせて測った値なので、そのまま使っても同じ動きにはならない。自分の腕で測り直す。
+
+[safety]
+rate = [90.0, 90.0, 90.0, 90.0, 90.0, 200.0]
+slow_rate = 20.0
+watchdog = 0.3
+follow_err = 20.0
+assist_max = 5.0
+follow_sec = 0.5
+place_load_pct = 25.0
+place_follow_deg = 2.5
+place_backoff_mm = 20.0
+
+[place]
+z_lift_mm = 10.0
+shift_mm = { "ring_l" = 11.9 }
+grip_range_deg = { "ring_s" = [0.5, 6.5], "ring_m" = [3.0, 14.5], "ring_l" = [13.0, 22.0] }
+hold_above_rod_s = 3.0
+descend_rate = 20.0
+shift_move_mm = { "1" = [0.0, 10.3], "2" = [0.2, 0.5], "3" = [-4.1, -8.0], "4" = [-16.9, 8.5], "5" = [-5.0, -8.9], "6" = [-5.0, 7.1], "7" = [-14.7, 9.3] }
+pick_lift_mm = { "0" = 4.0 }
+pick_lift_piece_mm = { "ring_l" = 3.0, "ring_m" = 0.0 }
+pick_shift_move_mm = { "3" = [0.0, 9.6], "5" = [-6.0, -7.6], "6" = [2.1, 0.3], "7" = [0.0, -8.3] }
+pick_close_move = { "4" = { "dr" = -10.0, "dt" = -10.0, "dz" = 0.0, "back_deg" = 0.0 }, "5" = { "dr" = 0.0, "dt" = -3.0, "dz" = 0.0, "back_deg" = 0.0 } }
+regrasp_g_th_deg = {}
+regrasp_max = 3
+regrasp_lift_mm = 3.0
+regrasp_shift_mm = [[2.0, 0.0], [2.0, 2.0], [2.0, -2.0]]
+place_grip_jump_deg = 0.0
+search_load_pct = 10.0
+search_lift_mm = 5.0
+search_hit_s = 0.15
+search_follow_deg = 1.0
+search_dirs_mm = [[-3.0, 0.0], [-5.0, 0.0], [-3.0, 3.0], [-3.0, -3.0], [0.0, 3.0], [0.0, -3.0]]
+search_pan_first = false
+search_rate_mm_s = 5.0
+search_probe_mm = 1.0
+search_max_s = 15.0
+release_guard = true
+release_guard_load_pct = 0.0
+release_retry_max = 2
+release_retry_dirs_mm = [[0.0, 0.0], [0.0, 4.0], [0.0, -4.0]]
+release_retry_dirs_by_k = { "7" = [[-5.0, 0.0], [-10.0, 0.0]] }
+cam_after_check = "stop"      # 記録の始めの値。画面で「記録だけ」("log")にも替えられる
+cam_after_tilt_k = [7]
+cam_after_tilt_deg = 25.0
+cam_watch_log = true
+release_retry_cam = true
+release_retry_cam_sign = { "-60" = 0, "0" = 0, "60" = -1 }
+release_retry_joint_rate_deg_s = 20.0
+hover_cam = true
+hover_cam_line_mm = 9.0
+hover_cam_by_k = { "4" = [6.0, 3.0] }
+hover_cam_dep_by_k = { "4" = [12.0, 9.0] }
+hover_cam_gain = { "-60" = 0.0, "0" = 0.0, "60" = -0.96 }
+search_cam = true
+search_cam_gain = { "-60" = [0.0, 0.5], "0" = [0.0, 0.0], "60" = [1.0, 0.0] }
+search_dirs_by_stand_mm = { "-60" = [[-6.0, 0.0], [-9.0, 0.0], [-12.0, 0.0], [-6.0, 3.0], [-6.0, -3.0], [-3.0, 0.0]] }
+cam_e_base_mm = { "1" = 13.8, "2" = -8.9, "3" = -6.5, "4" = 12.3, "5" = -7.1, "6" = 15.2, "7" = 22.6 }
+hover_probe = false
+hover_probe_k = [7]
+hover_probe_dr_mm = [0.0, -2.0, -4.0, -6.0, 0.0]
+hover_probe_hold_s = 2.0
+cam_top_k = [7]
+hover_top_by_k = { "7" = [10.5, 0.75, 10.0] }
+grip_offset_corr = true       # 記録の始めの値は false。成功した回では、画面で入れて使った
+grip_offset_k = [4]
+grip_offset_line_mm = -2.5
+grip_offset_gain = 1.0
+grip_offset_max_mm = 8.0
+
+[calib]
+# 土台の回る軸の 0 度のずれ。成功した回では 1.94 が効いていた。上のずらしの値は、この値と組で決めた。
+# 注釈のままだと 0.0 になる。自分の腕で測った値を書く(測り方は 使い方.md の「実機につなぐ」)
+# pan_zero_deg = 1.94

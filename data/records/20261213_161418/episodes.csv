@@ -1,0 +1,5 @@
+start_unix,end_unix,model,mode,k,piece,src,dst,src_level,dst_level,end_reason,result,note
+1797146107.950,1797146140.100,g3g,seven_auto,1,ring_s,-60,60,2,0,end,auto,
+1797146141.920,1797146176.020,g3g,seven_auto,2,ring_m,-60,0,1,0,end,auto,
+1797146177.972,1797146210.372,g3g,seven_auto,3,ring_s,60,0,0,1,end,auto,
+1797146211.824,1797146224.724,g3g,seven_auto,4,ring_l,-60,60,0,0,止まった(つかめていない(握り 15.5°、範囲 17.5〜22°)),ng,3手目をすでに失敗していたが、4手目はつかんで持ち上げたところでつかめていないを理由にとまった

@@ -1,0 +1,2 @@
+start_unix,end_unix,model,mode,k,piece,src,dst,src_level,dst_level,end_reason,result,note
+1797611175.192,1797611182.892,g3g,seven_auto,1,ring_s,-60,60,2,0,中止,ng,アームが動かない

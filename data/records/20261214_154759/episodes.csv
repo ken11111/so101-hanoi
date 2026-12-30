@@ -1,0 +1,8 @@
+start_unix,end_unix,model,mode,k,piece,src,dst,src_level,dst_level,end_reason,result,note
+1797230926.140,1797230958.890,g3g,seven_auto,1,ring_s,-60,60,2,0,end,auto,
+1797230960.508,1797230994.658,g3g,seven_auto,2,ring_m,-60,0,1,0,end,auto,
+1797230996.923,1797231028.823,g3g,seven_auto,3,ring_s,60,0,0,1,end,auto,
+1797231030.426,1797231066.776,g3g,seven_auto,4,ring_l,-60,60,0,0,end,auto,
+1797231068.941,1797231101.241,g3g,seven_auto,5,ring_s,0,-60,1,0,end,auto,
+1797231103.245,1797231135.395,g3g,seven_auto,6,ring_m,0,60,0,1,end,auto,
+1797231137.160,1797231168.360,g3g,seven_auto,7,ring_s,-60,60,0,2,end,ng,

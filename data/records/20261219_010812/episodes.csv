@@ -1,0 +1,10 @@
+start_unix,end_unix,model,mode,k,piece,src,dst,src_level,dst_level,end_reason,result,note
+1797610104.403,1797610136.803,g3g,seven_auto,1,ring_s,-60,60,2,0,end,auto,
+1797610141.060,1797610174.760,g3g,seven_auto,2,ring_m,-60,0,1,0,end,auto,
+1797610179.465,1797610211.515,g3g,seven_auto,3,ring_s,60,0,0,1,end,auto,
+1797610215.531,1797610251.781,g3g,seven_auto,4,ring_l,-60,60,0,0,end,auto,
+1797610257.097,1797610288.597,g3g,seven_auto,5,ring_s,0,-60,1,0,end,auto,
+1797610293.649,1797610325.799,g3g,seven_auto,6,ring_m,0,60,0,1,end,auto,
+1797610330.218,1797610360.668,g3g,seven_auto,7,ring_s,-60,60,0,2,end,ng,
+1797610439.422,1797610471.522,g3g,seven_auto,1,ring_s,-60,60,2,0,end,auto,
+1797610475.828,1797610499.778,g3g,seven_auto,2,ring_m,-60,0,1,0,止まった(置く間の当たり(肩の指令 − 実際 -2.9°)),ng,最後引っ掛かりを抜けたがとまってしまった。

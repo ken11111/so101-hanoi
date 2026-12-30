@@ -1,0 +1,9 @@
+so101-hanoi
+Copyright 2026 so101-hanoi contributors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes robot models derived from:
+- SO-ARM100 (TheRobotStudio), Apache License 2.0
+- MuJoCo Menagerie, robotstudio_so101, Apache License 2.0
+See LICENSES/ for the license texts and the list of changes.

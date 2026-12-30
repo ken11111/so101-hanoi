@@ -1,0 +1,7 @@
+start_unix,end_unix,model,mode,k,piece,src,dst,src_level,dst_level,end_reason,result,note
+1796988878.800,1796988911.550,g3g,dry,1,ring_s,-60,0,0,0,中止,dry,
+1796988933.278,1796988939.628,g3g,dry,1,ring_s,-60,0,0,0,中止,dry,
+1796988965.010,1796988976.260,g3g,dry,1,ring_s,-60,0,0,0,中止,dry,
+1796989041.130,1796989183.530,g3g,replay,1,ring_s,-60,0,2,0,end,replay,speed=0.25
+1796989416.744,1796989559.144,g3g,replay,1,ring_s,-60,0,2,0,end,replay,speed=0.25
+1796989727.108,1796989869.508,g3g,replay,1,ring_s,-60,0,2,0,end,replay,speed=0.25

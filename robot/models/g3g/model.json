@@ -1,0 +1,8 @@
+{
+ "name": "g3g",
+ "file": "model.onnx",
+ "note": "摩擦をばらつかせたお手本で学習(2026-12-09)。元は hanoi_so101_g3g_en0_b64",
+ "state_dim": 6, "env_dim": 10, "chunk": 32, "action_dim": 6,
+ "settings": {"ensemble": 0.0, "repeat": 2, "ma": 8, "end_z": 0.18, "end_still_deg": 0.3, "r_rod": 0.28, "dt": 0.05, "timeout": 70.0},
+ "sim_result": "摩擦 0.4 と 0.2 で 14/14 回、0.8 で 29/35 回"
+}

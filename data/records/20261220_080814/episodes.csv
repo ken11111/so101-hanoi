@@ -1,0 +1,12 @@
+start_unix,end_unix,model,mode,k,piece,src,dst,src_level,dst_level,end_reason,result,note
+1797721734.027,1797721765.977,g3g,seven_auto,1,ring_s,-60,60,2,0,end,auto,
+1797721771.096,1797721805.996,g3g,seven_auto,2,ring_m,-60,0,1,0,end,auto,
+1797721817.099,1797721849.549,g3g,seven_auto,3,ring_s,60,0,0,1,end,auto,
+1797721855.465,1797721855.515,g3g,seven_auto,4,ring_l,-60,60,0,0,止まった(3 手目: カメラで見ると、コマが棒に入っていない(高さ +11 mm)),ng,入っているのに入っていないと誤判定
+1797721952.265,1797721984.115,g3g,seven_auto,1,ring_s,-60,60,2,0,end,auto,
+1797721989.282,1797722023.332,g3g,seven_auto,2,ring_m,-60,0,1,0,end,auto,
+1797722030.257,1797722053.657,g3g,seven_auto,3,ring_s,60,0,0,1,止まった(置く間の当たり(肩の指令 − 実際 -3.8°)),ng,
+1797722117.917,1797722149.817,g3g,seven_auto,1,ring_s,-60,60,2,0,end,auto,
+1797722154.579,1797722188.779,g3g,seven_auto,2,ring_m,-60,0,1,0,end,auto,
+1797722195.631,1797722228.481,g3g,seven_auto,3,ring_s,60,0,0,1,end,auto,
+1797722234.352,1797722234.402,g3g,seven_auto,4,ring_l,-60,60,0,0,止まった(3 手目: カメラで見ると、コマが棒に入っていない(高さ +10 mm)),ng,

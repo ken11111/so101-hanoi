@@ -1,0 +1,52 @@
+@startuml system
+!include <C4/C4_Container>
+skinparam defaultFontName "Noto Sans CJK JP"
+skinparam wrapWidth 260
+HIDE_STEREOTYPE()
+LAYOUT_TOP_DOWN()
+title システム構成(C4 モデルのコンテナ図)
+
+Person(op, "操作する人", "始める・止める。電源を手元で切れるようにする")
+
+System_Boundary(train, "学習用の PC(Docker)") {
+  Container(gz, "シミュレーション", "Gazebo、ROS 2", "お手本 30 回を作る。モデルを評価する")
+  Container(learn, "学習", "Python、LeRobot(ACT)", "模倣学習。推論の設定は CEM で探す")
+}
+
+System_Boundary(real, "実機の PC(Windows)") {
+  Container(gui, "操作画面", "Rust、egui", "操作、状態の表示、カメラの取り込み")
+  Container(server, "制御サーバー", "Python", "補正を足し、見張り、止める。腕へ指令を出すのは、ここだけ")
+  Container(infer, "推論", "Python、ONNX Runtime", "関節の角度とコマの推定位置から、次の角度を出す")
+  ContainerDb(rec, "記録", "CSV、JPEG", "角度・トルク・画像・止まった理由")
+}
+
+System_Ext(cam, "斜め上のカメラ", "Web カメラ 1 台")
+System_Ext(arm, "SO-101", "5 関節 + グリッパ")
+
+Rel(gz, learn, "お手本", "rosbag → LeRobot 形式")
+Rel(learn, infer, "学習済みのモデル", "model.onnx")
+Rel(op, gui, "操作する")
+Rel(gui, server, "操作を送り、状態を読む", "HTTP、同じ PC の中")
+BiRel_R(server, infer, "今の状態 / 次の角度", "20 回/秒")
+Rel(cam, gui, "映像", "USB")
+Rel(gui, rec, "画像を書く", "JPEG")
+Rel(rec, server, "最新の画像を読む(ずれを測る)")
+Rel(server, rec, "角度・トルクを書く", "CSV")
+BiRel_D(server, arm, "角度の指令 / 角度・トルク", "USB、50 回/秒")
+skinparam legend {
+  BackgroundColor #FAFAFA
+  BorderColor #BBBBBB
+  FontColor #333333
+  FontSize 13
+}
+legend right
+<color:#333333>**凡例**</color>
+|<#08427B>      |<color:#333333> 使う人</color> |
+|<#438DD5>      |<color:#333333> 今回作ったソフトとデータ(円柱 = データの置き場)</color> |
+|<#999999>      |<color:#333333> 外の機器</color> |
+|<color:#333333>[ ]</color> |<color:#333333> 箱の中の斜体 = 使った技術</color> |
+|<color:#333333>┄┄</color> |<color:#333333> 点線の枠 = 同じ PC の中</color> |
+|<color:#333333>→</color> |<color:#333333> 渡す向き(太字 = 渡す物・すること、[ ] = 方法・速さ)</color> |
+|<color:#333333>↔</color> |<color:#333333> 両方向のやり取り</color> |
+endlegend
+@enduml

@@ -1,0 +1,74 @@
+{
+"start": 1797153340.292772,
+"backend": "real",
+"joints": [
+"shoulder_pan",
+"shoulder_lift",
+"elbow_flex",
+"wrist_flex",
+"wrist_roll",
+"gripper"
+],
+"unit": "deg",
+"hz": 50,
+"config": {
+"safety": {
+"rate": [
+90.0,
+90.0,
+90.0,
+90.0,
+90.0,
+200.0
+],
+"slow_rate": 20.0,
+"watchdog": 0.3,
+"follow_err": 20.0,
+"assist_max": 5.0,
+"follow_sec": 0.5,
+"place_load_pct": 20.0,
+"place_follow_deg": 1.0,
+"place_backoff_mm": 20.0
+},
+"start_pose": {
+"deg": [
+0.0,
+-98.5,
+91.5,
+34.4,
+0.0,
+95.0
+],
+"tol": 3.0
+},
+"place": {
+"z_lift_mm": 10.0,
+"shift_mm": {
+"ring_l": 16.5
+},
+"grip_range_deg": {
+"ring_s": [
+0.5,
+6.5
+],
+"ring_m": [
+7.0,
+14.5
+],
+"ring_l": [
+17.5,
+22.0
+]
+},
+"hold_above_rod_s": 0.5,
+"descend_rate": 20.0,
+"shift_move_mm": {},
+"pick_lift_mm": {
+"0": 4.0
+},
+"pick_lift_piece_mm": {
+"ring_l": 0.0
+}
+}
+}
+}

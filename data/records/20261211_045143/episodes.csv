@@ -1,0 +1,2 @@
+start_unix,end_unix,model,mode,k,piece,src,dst,src_level,dst_level,end_reason,result,note
+1796932308.503,1796932318.953,g3g,one,1,ring_s,-60,60,0,0,停止ボタン,ng,e2e

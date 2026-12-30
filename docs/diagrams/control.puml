@@ -1,0 +1,49 @@
+@startuml control
+!include <C4/C4_Component>
+skinparam defaultFontName "Noto Sans CJK JP"
+skinparam wrapWidth 270
+HIDE_STEREOTYPE()
+LAYOUT_TOP_DOWN()
+title 制御サーバーの中(C4 モデルのコンポーネント図)
+
+Container_Ext(infer, "推論", "infer.py", "学習した AI(ACT)")
+ContainerDb_Ext(rec, "記録", "JPEG", "斜め上のカメラの画像")
+
+Container_Boundary(server, "制御サーバー") {
+  Component(runner, "7 手の進行", "model.py", "手の順番を決まった手順で与え、AI の出した角度を受け取る")
+  Component(watch, "気づいて、動きを変える", "server.py", "当たり → 入れ直す。つかみ損ね・入っていない → 止まる")
+  Component(offset, "補正", "server.py、lift.py", "前もって測った値と、カメラで測ったずれを、関節の角度に直して足す")
+  Component(camc, "カメラの測り", "cam_check.py", "穴と棒のずれ、棒に入ったかを測る")
+  Component(safe, "安全", "safety.py、server.py", "速さの上限。強く押したら(25 % 超)、手を上げて止まる")
+  Component(bus, "腕との通信", "arm_sts.py", "角度とトルクを読み、指令を送る")
+}
+System_Ext(arm, "SO-101", "ロボットアーム")
+
+BiRel_R(runner, infer, "状態 / 次の角度")
+Rel(rec, camc, "最新の画像")
+Rel(runner, safe, "AI の角度")
+Rel(camc, offset, "ずれ")
+Rel(camc, watch, "入ったか")
+Rel(safe, offset, "速さを抑えた角度")
+Rel(watch, offset, "ずらす量・上げ下げ")
+Rel(watch, safe, "当たり・止める")
+Rel(offset, bus, "補正した指令")
+Rel_U(bus, watch, "肩のトルク・指の開き")
+BiRel(bus, arm, "USB、50 回/秒")
+skinparam legend {
+  BackgroundColor #FAFAFA
+  BorderColor #BBBBBB
+  FontColor #333333
+  FontSize 13
+}
+legend right
+<color:#333333>**凡例**</color>
+|<#85BBF0>      |<color:#333333> 制御サーバーの部品</color> |
+|<#B3B3B3>      |<color:#333333> 制御サーバーの外のソフトとデータ(円柱 = データの置き場)</color> |
+|<#999999>      |<color:#333333> 外の機器</color> |
+|<color:#333333>[ ]</color> |<color:#333333> 箱の中の斜体 = ファイル名・形式</color> |
+|<color:#333333>┄┄</color> |<color:#333333> 点線の枠 = 制御サーバーの範囲</color> |
+|<color:#333333>→</color> |<color:#333333> 渡す向き(太字 = 渡す物・すること、[ ] = 方法・速さ)</color> |
+|<color:#333333>↔</color> |<color:#333333> 両方向のやり取り</color> |
+endlegend
+@enduml

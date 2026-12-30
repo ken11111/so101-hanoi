@@ -1,0 +1,7 @@
+start_unix,end_unix,model,mode,k,piece,src,dst,src_level,dst_level,end_reason,result,note
+1797019131.309,1797019164.259,g3g,seven,1,ring_s,-60,60,2,0,end,ng,
+1797019271.408,1797019303.008,g3g,seven,1,ring_s,-60,60,2,0,end,ok,
+1797019319.143,1797019355.143,g3g,seven,2,ring_m,-60,0,1,0,中止,ng,
+1797019402.963,1797019434.963,g3g,seven,1,ring_s,-60,60,2,0,end,ok,
+1797019444.821,1797019479.471,g3g,seven,2,ring_m,-60,0,1,0,end,ok,
+1797019482.584,1797019500.334,,seven,3,ring_s,60,0,0,1,推論が間に合わない,ng,3手目、コマを台の上まで運んだところで、推論が間に合わないのメッセージとともに停止

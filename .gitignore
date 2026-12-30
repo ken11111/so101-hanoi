@@ -1,0 +1,7 @@
+target/
+__pycache__/
+*.pyc
+config/local.toml
+robot/config/local.toml
+robot/models/*/*.onnx
+data/raw/

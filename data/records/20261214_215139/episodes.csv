@@ -1,0 +1,9 @@
+start_unix,end_unix,model,mode,k,piece,src,dst,src_level,dst_level,end_reason,result,note
+1797252715.869,1797252748.319,g3g,seven_auto,1,ring_s,-60,60,2,0,end,auto,
+1797252750.194,1797252784.144,g3g,seven_auto,2,ring_m,-60,0,1,0,end,auto,
+1797252786.261,1797252818.561,g3g,seven_auto,3,ring_s,60,0,0,1,end,auto,
+1797252820.063,1797252856.863,g3g,seven_auto,4,ring_l,-60,60,0,0,end,auto,
+1797252858.965,1797252891.065,g3g,seven_auto,5,ring_s,0,-60,1,0,end,auto,
+1797252892.867,1797252925.117,g3g,seven_auto,6,ring_m,0,60,0,1,end,auto,
+1797252927.033,1797252959.233,g3g,seven_auto,7,ring_s,-60,60,0,2,end,ng,
+1797253008.979,1797253017.579,g3g,seven_auto,1,ring_s,-60,60,2,0,止まった(つかめていない(握り -8.6°、範囲 0.5〜6.5°)),ng,

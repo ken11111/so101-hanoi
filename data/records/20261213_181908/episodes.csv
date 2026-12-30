@@ -1,0 +1,8 @@
+start_unix,end_unix,model,mode,k,piece,src,dst,src_level,dst_level,end_reason,result,note
+1797153586.479,1797153618.879,g3g,seven_auto,1,ring_s,-60,60,2,0,end,auto,
+1797153620.836,1797153654.836,g3g,seven_auto,2,ring_m,-60,0,1,0,end,auto,
+1797153657.043,1797153689.643,g3g,seven_auto,3,ring_s,60,0,0,1,end,auto,
+1797153691.300,1797153727.750,g3g,seven_auto,4,ring_l,-60,60,0,0,end,auto,
+1797153729.928,1797153761.528,g3g,seven_auto,5,ring_s,0,-60,1,0,end,auto,
+1797153763.434,1797153796.234,g3g,seven_auto,6,ring_m,0,60,0,1,end,auto,
+1797153798.091,1797153830.091,g3g,seven_auto,7,ring_s,-60,60,0,2,end,ng,6手目で中のコマを落とした。7手目で小のコマを掴むときに台座にも触れた
